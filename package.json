@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "rollup": "^4.61.0"
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "start": "live-server"
+  }
+}
